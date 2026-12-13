@@ -30,6 +30,17 @@ Responsive Design: Designed to work on desktop and mobile screens.
 
 Animated Interface: Smooth transitions, interactive buttons, and visual effects.
 
+## Screenshots
+
+### Start Screen
+![QuizMaster Start Screen](screenshots/start-screen.png)
+
+### Quiz Screen
+![QuizMaster Quiz Screen](screenshots/quiz-screen.png)
+
+### Result Screen
+![QuizMaster Result Screen](screenshots/result-screen.png)
+
 🛠️ Technologies Used
 
 HTML5
